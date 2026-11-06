@@ -30,9 +30,19 @@
 - [[Google Colab|Google Colab]]: Notebooks in the browser, free T4 GPU, Drive, Gemini; your first GPU
 - [[GPUs & Acceleration|GPUs & Acceleration]]: Why GPUs help; zero-code-change speed-ups for pandas, scikit-learn and XGBoost
 
+## Hugging Face
+- [[Hugging Face - Basic|Hugging Face - Basic]]: The Hub, model cards & licences, pipelines and datasets on insurance text
+- [[Hugging Face - Intermediate|Hugging Face - Intermediate]]: Tokenizers, fine-tuning a claims-message classifier, pushing to the Hub, semantic search
+- [[Hugging Face - Advanced|Hugging Face - Advanced]]: LoRA, 4-bit quantisation, Inference Providers, Spaces, agents on claims data
+
 ## Machine Learning on Tabular Data
 - [[Tabular ML - Gradient Boosting|Tabular ML - Gradient Boosting]]: XGBoost, CatBoost & LightGBM, the gold standard for structured data
 - [[Tabular ML - Foundation Models|Tabular ML - Foundation Models]]: TabPFN, TabFM, LimiX & TableGPT2: zero-shot prediction and text-to-table LLMs
+
+## Data Pipelines with Kedro
+- [[Kedro - Basic|Kedro - Basic]]: Nodes, pipelines, Data Catalog, Kedro-Viz; a claims-frequency pipeline
+- [[Kedro - Intermediate|Kedro - Intermediate]]: Parameters, environments, namespaces (champion vs challenger), factories, versioning, testing
+- [[Kedro - Advanced|Kedro - Advanced]]: Hooks, data validation, MLflow-tracked GLM, runners, Docker, Airflow, GenAI nodes
 
 ## Source Control
 - [[Git in VS Code|Git in VSCode]]: Using Git version control within VS Code

@@ -22,9 +22,19 @@
 - [[Google Colab|Google Colab]]
 - [[GPUs & Acceleration|GPUs & Acceleration]]
 
+**Hugging Face**
+- [[Hugging Face - Basic|Hugging Face - Basic]]
+- [[Hugging Face - Intermediate|Hugging Face - Intermediate]]
+- [[Hugging Face - Advanced|Hugging Face - Advanced]]
+
 **Machine Learning on Tabular Data**
 - [[Tabular ML - Gradient Boosting|Tabular ML - Gradient Boosting]]
 - [[Tabular ML - Foundation Models|Tabular ML - Foundation Models]]
+
+**Data Pipelines with Kedro**
+- [[Kedro - Basic|Kedro - Basic]]
+- [[Kedro - Intermediate|Kedro - Intermediate]]
+- [[Kedro - Advanced|Kedro - Advanced]]
 
 **Source Control**
 - [[Git in VS Code|Git in VSCode]]
