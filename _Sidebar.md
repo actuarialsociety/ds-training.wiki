@@ -4,7 +4,6 @@
 **Core Skills**
 - [[Python - Basic|Python - Basic]]
 - [[GitHub Copilot|GitHub Copilot]]
-- [[Continue|Continue]]
 - [[Terminal in Windows|Terminal in Windows]]
 - [[Terminal in Mac|Terminal in Mac]]
 - [[Windows Subsystem for Linux|Windows Subsystem Linux]]
